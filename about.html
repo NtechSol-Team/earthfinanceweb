@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us | Arthx Finance</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-bright": "#fcf9f8",
+                        "on-surface": "#1c1b1b",
+                        "error": "#ba1a1a",
+                        "secondary-fixed-dim": "#84d5c5",
+                        "primary-fixed-dim": "#abc7ff",
+                        "surface-tint": "#3e5e95",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "primary": "#00193c",
+                        "inverse-primary": "#abc7ff",
+                        "tertiary-fixed-dim": "#e9c349",
+                        "on-surface-variant": "#43474f",
+                        "primary-fixed": "#d7e2ff",
+                        "surface-container": "#f0edec",
+                        "outline-variant": "#c4c6d1",
+                        "secondary-fixed": "#a0f2e1",
+                        "background": "#fcf9f8",
+                        "on-error": "#ffffff",
+                        "surface": "#fcf9f8",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed": "#241a00",
+                        "on-tertiary": "#ffffff",
+                        "tertiary": "#735c00",
+                        "surface-dim": "#dcd9d9",
+                        "on-secondary-container": "#0f6f62",
+                        "secondary-container": "#9defde",
+                        "on-primary": "#ffffff",
+                        "surface-variant": "#e5e2e1",
+                        "on-secondary-fixed-variant": "#005046",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#00201b",
+                        "secondary": "#046b5e",
+                        "primary-container": "#002d62",
+                        "on-primary-container": "#7796d1",
+                        "tertiary-fixed": "#ffe088",
+                        "on-primary-fixed": "#001b3f",
+                        "on-primary-fixed-variant": "#24467c",
+                        "on-secondary": "#ffffff",
+                        "inverse-surface": "#313030",
+                        "inverse-on-surface": "#f3f0ef",
+                        "surface-container-low": "#f6f3f2",
+                        "surface-container-high": "#ebe7e7",
+                        "outline": "#747781",
+                        "error-container": "#ffdad6",
+                        "tertiary-container": "#cca730",
+                        "surface-container-highest": "#e5e2e1",
+                        "on-tertiary-container": "#4f3e00",
+                        "on-background": "#1c1b1b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #fcf9f8; color: #1c1b1b; }
+        .font-headline { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-nav { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(24px); }
+    </style>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"/>
+</head>
+<body class="bg-background text-on-background selection:bg-secondary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl shadow-sm">
+<div class="max-w-7xl mx-auto px-8 flex justify-between items-center h-20">
+<a class="text-2xl font-bold tracking-tighter text-[#002D62] font-headline" href="#"><img alt="Arthx Finance Logo" class="h-10 w-auto" src="https://lh3.googleusercontent.com/aida/ADBb0uh6LmItOfzbsCxD7ZcEmLNmYj9u20gxEBsMA33rRqiXkMhBIaB3JHS8N3wlotu3WJv8w3_iyxK8SnNCHnLKu5DiuYXc678pT_FKuqCuPKDTC5xKD1YtjMydFXEEBlNKkGbAj9kzvEWyJ2ss6JpmEWCXI0U5O3iZSr8D7ekVgFiEUnNNCmS8KLmVYxkXtSuePBkNzETBNQAnBfC0iCOzw8rWCmJGS-YUUxk9muYdgL6J_AG18k0k2gzuzpOtfe4N_gMAiJLjU6dWiQ"/></a>
+<div class="hidden md:flex items-center space-x-10">
+<a class="text-slate-600 hover:text-[#002D62] transition-colors font-['Manrope'] tracking-tight" href="index.html">Home</a>
+<a class="text-slate-600 hover:text-[#002D62] transition-colors font-['Manrope'] tracking-tight" href="services.html">Services</a>
+<a class="text-[#002D62] font-bold border-b-2 border-[#046b5e] pb-1 font-['Manrope'] tracking-tight" href="about.html">About</a>
+<a class="text-slate-600 hover:text-[#002D62] transition-colors font-['Manrope'] tracking-tight" href="#">Blog</a>
+<a class="text-slate-600 hover:text-[#002D62] transition-colors font-['Manrope'] tracking-tight" href="contact.html">Contact</a>
+</div>
+<a href="contact.html" class="bg-primary-container text-white px-6 py-2.5 rounded-full font-headline font-semibold hover:opacity-80 transition-all scale-95 active:scale-90 inline-block text-center">
+                Book Consultation
+            </a>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section: Firm Overview -->
+<section class="relative overflow-hidden pt-24 pb-32">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div>
+<span class="inline-flex items-center px-4 py-1.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed text-xs font-bold tracking-widest uppercase mb-8">
+<span class="material-symbols-outlined text-sm mr-2" style="font-variation-settings: 'FILL' 1;">verified</span>
+                        Since 1998
+                    </span>
+<h1 class="text-6xl font-extrabold font-headline text-primary tracking-tighter leading-tight mb-8">
+                        Trust, Compliance, and <span class="text-secondary">Financial Expertise</span>
+</h1>
+<p class="text-xl text-on-surface-variant leading-relaxed mb-12 max-w-xl">
+                        Arthx Finance is a premier Chartered Accountancy firm dedicated to navigating the complexities of modern finance with structural integrity and surgical precision.
+                    </p>
+<div class="flex gap-4">
+<div class="p-6 bg-surface-container-lowest rounded-xl shadow-[32px_32px_64px_rgba(0,25,60,0.04)] flex flex-col gap-2">
+<span class="text-3xl font-bold text-primary font-headline">25+</span>
+<span class="text-sm text-on-surface-variant uppercase tracking-widest">Years Experience</span>
+</div>
+<div class="p-6 bg-surface-container-lowest rounded-xl shadow-[32px_32px_64px_rgba(0,25,60,0.04)] flex flex-col gap-2">
+<span class="text-3xl font-bold text-primary font-headline">500+</span>
+<span class="text-sm text-on-surface-variant uppercase tracking-widest">Global Clients</span>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -top-10 -left-10 w-64 h-64 bg-secondary-container/20 rounded-full blur-3xl"></div>
+<div class="relative z-10 aspect-[4/5] rounded-xl overflow-hidden shadow-2xl">
+<img class="w-full h-full object-cover" data-alt="Modern high-end corporate office interior with glass walls, minimal furniture, and soft architectural lighting representing transparency" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeFWL7d7-YYfJWsV5HBtUB6UziOkKwkcO0eNfSRpQPD5tzi0GYi7i-_2JN8D0JX4TpzvnvJQ-fdzUL_x-erydmUcrLXYyb3Fia7dKfy4ZFcnVXwsjk7Y1C1-O6zn77L2ZoddihBf3mnw6Dh_AC9zUyO5hR7kfs5x_vzuCEpD4Pu0NSTgdFwaVUkLKHiZsnxn1Ke5EeoA_R5pDprRaKb2WQmHkcAPRo2M4tE6TqfC-GQzjGmC9sp9vBSujKijwmIEg2zrlc2pOenJ2G"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Vision & Mission: Asymmetric Bento Grid -->
+<section class="py-32 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Vision Card -->
+<div class="md:col-span-7 bg-surface-container-lowest p-12 rounded-xl flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-secondary text-5xl mb-8" data-icon="visibility">visibility</span>
+<h2 class="text-4xl font-bold font-headline text-primary mb-6">Our Vision</h2>
+<p class="text-lg text-on-surface-variant leading-relaxed max-w-lg">
+                                To be the global standard for financial integrity, redefining how institutions perceive compliance—not as a hurdle, but as a strategic foundation for exponential growth.
+                            </p>
+</div>
+<div class="mt-12 h-1 w-24 bg-secondary rounded-full"></div>
+</div>
+<!-- Trust Badges -->
+<div class="md:col-span-5 flex flex-col gap-8">
+<div class="bg-primary p-10 rounded-xl text-white">
+<h3 class="text-xl font-bold font-headline mb-6">Accreditations</h3>
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary-fixed" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+</div>
+<div>
+<p class="font-bold">Certified CA Firm</p>
+<p class="text-xs text-white/60">ICAI Registered &amp; Audited</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary-fixed" style="font-variation-settings: 'FILL' 1;">gavel</span>
+</div>
+<div>
+<p class="font-bold">Quality Compliance</p>
+<p class="text-xs text-white/60">ISO 9001:2015 Certified</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-secondary-container p-10 rounded-xl relative overflow-hidden">
+<span class="material-symbols-outlined absolute -right-4 -bottom-4 text-9xl text-on-secondary-container/10" style="font-variation-settings: 'FILL' 1;">security</span>
+<h3 class="text-xl font-bold font-headline text-on-secondary-container mb-4">Integrity First</h3>
+<p class="text-on-secondary-container/80 text-sm leading-relaxed">Every audit, every report, and every consultation is governed by our zero-compromise policy on ethics.</p>
+</div>
+</div>
+<!-- Mission Card -->
+<div class="md:col-span-12 bg-primary-container p-16 rounded-xl flex flex-col md:flex-row items-center gap-16">
+<div class="md:w-1/2">
+<h2 class="text-4xl font-bold font-headline text-white mb-8">Our Mission</h2>
+<p class="text-on-primary-container text-lg leading-relaxed">
+                                We empower businesses by providing actionable financial intelligence. Our mission is to transform complex regulatory landscapes into clear, navigable paths for our partners, ensuring long-term fiscal health and institutional resilience.
+                            </p>
+</div>
+<div class="md:w-1/2 grid grid-cols-2 gap-4">
+<div class="p-6 bg-white/5 rounded-lg border border-white/10">
+<span class="material-symbols-outlined text-white mb-2" data-icon="hub">hub</span>
+<p class="text-white font-bold">Network</p>
+</div>
+<div class="p-6 bg-white/5 rounded-lg border border-white/10">
+<span class="material-symbols-outlined text-white mb-2" data-icon="analytics">analytics</span>
+<p class="text-white font-bold">Precision</p>
+</div>
+<div class="p-6 bg-white/5 rounded-lg border border-white/10">
+<span class="material-symbols-outlined text-white mb-2" data-icon="policy">policy</span>
+<p class="text-white font-bold">Protocol</p>
+</div>
+<div class="p-6 bg-white/5 rounded-lg border border-white/10">
+<span class="material-symbols-outlined text-white mb-2" data-icon="handshake">handshake</span>
+<p class="text-white font-bold">Ethics</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Founder/CA Profile: Architectural Layout -->
+<section class="py-32 bg-background">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col lg:flex-row items-start gap-24">
+<div class="lg:w-2/5 sticky top-32">
+<div class="relative group">
+<div class="absolute inset-0 bg-primary translate-x-4 translate-y-4 rounded-xl -z-10 group-hover:translate-x-6 group-hover:translate-y-6 transition-transform"></div>
+<div class="aspect-[3/4] rounded-xl overflow-hidden bg-surface-container-high relative">
+<img class="w-full h-full object-cover" data-alt="Professional portrait of founder Kevin P. Savaliya" src="Founder image.jpeg"/>
+</div>
+</div>
+<div class="mt-12 space-y-4">
+<div class="flex items-center gap-4 text-primary">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+<span class="font-medium">kevin.savaliya@arthxfinance.com</span>
+</div>
+<div class="flex items-center gap-4 text-primary">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+<span class="font-medium">9824037485</span>
+</div>
+</div>
+</div>
+<div class="lg:w-3/5">
+<span class="text-secondary font-bold tracking-widest uppercase text-sm mb-4 block">Leadership</span>
+<h2 class="text-5xl font-bold font-headline text-primary mb-4 leading-tight">Kevin P. Savaliya</h2>
+<p class="text-xl text-tertiary font-medium mb-12">Founding Partner &amp; Chief Auditor</p>
+<div class="space-y-8 text-on-surface-variant leading-relaxed text-lg">
+<p>
+                                With over two decades of experience in forensic accounting and international tax law, Kevin founded Arthx Finance with a single goal: to restore the personal touch to institutional financial services. 
+                            </p>
+<p>
+                                Prior to founding the firm, Kevin served as a Senior Advisor for several Fortune 500 companies, overseeing multi-billion dollar mergers and ensuring rigorous compliance across three continents. 
+                            </p>
+<blockquote class="border-l-4 border-secondary pl-8 py-4 my-12 italic text-primary font-medium text-2xl font-headline">
+                                "Financial integrity is not a checkbox; it is the oxygen of sustainable commerce."
+                            </blockquote>
+<p>
+                                Today, he leads a team of thirty specialists, personally overseeing the firm's most complex audit engagements and strategic financial planning for high-net-worth individuals.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="pb-32 px-8">
+<div class="max-w-7xl mx-auto bg-primary rounded-3xl p-16 md:p-24 relative overflow-hidden text-center">
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,#002d62_0%,transparent_100%)] opacity-50"></div>
+<div class="relative z-10">
+<h2 class="text-4xl md:text-5xl font-bold font-headline text-white mb-8 tracking-tight">Ready to fortify your financial future?</h2>
+<p class="text-on-primary-container text-xl mb-12 max-w-2xl mx-auto">Our partners are ready to provide the clarity and compliance your business deserves.</p>
+<button class="bg-tertiary-fixed text-on-tertiary-fixed px-10 py-4 rounded-full font-bold text-lg hover:opacity-90 transition-all scale-100 active:scale-95">
+                        Schedule a Strategy Session
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-16 px-8 mt-auto bg-[#f6f3f2] dark:bg-slate-900 font-['Inter'] text-sm">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="md:col-span-1">
+<a class="block mb-6" href="#"><img alt="Arthx Finance Logo" class="h-10 w-auto" src="https://lh3.googleusercontent.com/aida/ADBb0uh6LmItOfzbsCxD7ZcEmLNmYj9u20gxEBsMA33rRqiXkMhBIaB3JHS8N3wlotu3WJv8w3_iyxK8SnNCHnLKu5DiuYXc678pT_FKuqCuPKDTC5xKD1YtjMydFXEEBlNKkGbAj9kzvEWyJ2ss6JpmEWCXI0U5O3iZSr8D7ekVgFiEUnNNCmS8KLmVYxkXtSuePBkNzETBNQAnBfC0iCOzw8rWCmJGS-YUUxk9muYdgL6J_AG18k0k2gzuzpOtfe4N_gMAiJLjU6dWiQ"/></a>
+<p class="text-slate-500 mb-6 leading-relaxed">Institutional excellence in financial consulting and compliance services.</p>
+</div>
+<div>
+<h4 class="text-[#002D62] font-bold mb-6">Expertise</h4>
+<ul class="space-y-4 text-slate-500">
+<li><a class="hover:text-[#735c00] transition-colors" href="#">Corporate Audit</a></li>
+<li><a class="hover:text-[#735c00] transition-colors" href="#">Tax Strategy</a></li>
+<li><a class="hover:text-[#735c00] transition-colors" href="#">Risk Assessment</a></li>
+<li><a class="hover:text-[#735c00] transition-colors" href="#">Compliance</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-[#002D62] font-bold mb-6">Company</h4>
+<ul class="space-y-4 text-slate-500">
+<li><a class="text-[#046b5e] font-semibold" href="about.html">About Us</a></li>
+<li><a class="hover:text-[#735c00] transition-colors" href="#">Our Team</a></li>
+<li><a class="hover:text-[#735c00] transition-colors" href="#">Careers</a></li>
+<li><a class="hover:text-[#735c00] transition-colors" href="contact.html">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-[#002D62] font-bold mb-6">Legal</h4>
+<ul class="space-y-4 text-slate-500">
+<li><a class="hover:text-[#735c00] transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-[#735c00] transition-colors" href="#">Terms of Service</a></li>
+<li><a class="hover:text-[#735c00] transition-colors" href="#">Compliance</a></li>
+<li><a class="hover:text-[#735c00] transition-colors" href="#">Sitemap</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-16 pt-8 border-t border-slate-200">
+<p class="text-slate-400 text-center">© 2024 Arthx Finance. All Rights Reserved. | Designed and Developed by <a href="https://nakranitechno.onrender.com/" class="text-secondary hover:underline transition-all">Nakrani Techno & Solution</a></p>
+</div>
+</footer>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const fadeElements = document.querySelectorAll('section h1, section h2, section h3, section h4, section p, .bg-surface-container-low, .bg-surface-container-lowest, img, .relative.z-10');
+      fadeElements.forEach((el, index) => {
+        if(!el.hasAttribute('data-aos')) {
+          el.setAttribute('data-aos', 'fade-up');
+        }
+      });
+      AOS.init({ 
+        duration: 600,
+        easing: 'ease-out-cubic',
+        once: true, 
+        offset: 50,
+        delay: 50
+      });
+    });
+  </script>
+</body></html>

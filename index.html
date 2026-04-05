@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Arthx Finance | Smart Financial Solutions</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-bright": "#fcf9f8",
+                    "on-surface": "#1c1b1b",
+                    "error": "#ba1a1a",
+                    "secondary-fixed-dim": "#84d5c5",
+                    "primary-fixed-dim": "#abc7ff",
+                    "surface-tint": "#3e5e95",
+                    "on-tertiary-fixed-variant": "#574500",
+                    "primary": "#00193c",
+                    "inverse-primary": "#abc7ff",
+                    "tertiary-fixed-dim": "#e9c349",
+                    "on-surface-variant": "#43474f",
+                    "primary-fixed": "#d7e2ff",
+                    "surface-container": "#f0edec",
+                    "outline-variant": "#c4c6d1",
+                    "secondary-fixed": "#a0f2e1",
+                    "background": "#fcf9f8",
+                    "on-error": "#ffffff",
+                    "surface": "#fcf9f8",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-fixed": "#241a00",
+                    "on-tertiary": "#ffffff",
+                    "tertiary": "#735c00",
+                    "surface-dim": "#dcd9d9",
+                    "on-secondary-container": "#0f6f62",
+                    "secondary-container": "#9defde",
+                    "on-primary": "#ffffff",
+                    "surface-variant": "#e5e2e1",
+                    "on-secondary-fixed-variant": "#005046",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed": "#00201b",
+                    "secondary": "#046b5e",
+                    "primary-container": "#002d62",
+                    "on-primary-container": "#7796d1",
+                    "tertiary-fixed": "#ffe088",
+                    "on-primary-fixed": "#001b3f",
+                    "on-primary-fixed-variant": "#24467c",
+                    "on-secondary": "#ffffff",
+                    "inverse-surface": "#313030",
+                    "inverse-on-surface": "#f3f0ef",
+                    "surface-container-low": "#f6f3f2",
+                    "surface-container-high": "#ebe7e7",
+                    "outline": "#747781",
+                    "error-container": "#ffdad6",
+                    "tertiary-container": "#cca730",
+                    "surface-container-highest": "#e5e2e1",
+                    "on-tertiary-container": "#4f3e00",
+                    "on-background": "#1c1b1b"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-nav {
+        background: rgba(255, 255, 255, 0.8);
+        backdrop-filter: blur(24px);
+      }
+      .hero-gradient {
+        background: radial-gradient(circle at top right, #002d62, #00193c);
+      }
+    </style>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"/>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl shadow-sm dark:shadow-none">
+<div class="max-w-7xl mx-auto px-8 flex justify-between items-center h-20">
+<div class="text-2xl font-bold tracking-tighter text-[#002D62] dark:text-white font-['Manrope']"><img alt="Arthx Finance Logo" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0uh6LmItOfzbsCxD7ZcEmLNmYj9u20gxEBsMA33rRqiXkMhBIaB3JHS8N3wlotu3WJv8w3_iyxK8SnNCHnLKu5DiuYXc678pT_FKuqCuPKDTC5xKD1YtjMydFXEEBlNKkGbAj9kzvEWyJ2ss6JpmEWCXI0U5O3iZSr8D7ekVgFiEUnNNCmS8KLmVYxkXtSuePBkNzETBNQAnBfC0iCOzw8rWCmJGS-YUUxk9muYdgL6J_AG18k0k2gzuzpOtfe4N_gMAiJLjU6dWiQ"/></div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="font-['Manrope'] tracking-tight text-[#002D62] dark:text-white font-bold border-b-2 border-[#046b5e] pb-1" href="index.html">Home</a>
+<a class="font-['Manrope'] tracking-tight text-slate-600 dark:text-slate-400 hover:text-[#002D62] dark:hover:text-white transition-colors" href="services.html">Services</a>
+<a class="font-['Manrope'] tracking-tight text-slate-600 dark:text-slate-400 hover:text-[#002D62] dark:hover:text-white transition-colors" href="about.html">About</a>
+<a class="font-['Manrope'] tracking-tight text-slate-600 dark:text-slate-400 hover:text-[#002D62] dark:hover:text-white transition-colors" href="#">Blog</a>
+<a class="font-['Manrope'] tracking-tight text-slate-600 dark:text-slate-400 hover:text-[#002D62] dark:hover:text-white transition-colors" href="contact.html">Contact</a>
+</div>
+<a href="contact.html" class="bg-primary hover:opacity-80 transition-all text-white px-6 py-2.5 rounded-full font-semibold scale-95 active:scale-90 transition-transform inline-block text-center">
+                Book Consultation
+            </a>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative pt-32 pb-20 overflow-hidden hero-gradient text-white">
+<div class="max-w-7xl mx-auto px-8 grid lg:grid-cols-2 gap-12 items-center">
+<div class="z-10">
+<span class="inline-block px-4 py-1.5 mb-6 rounded-full bg-secondary-container/20 text-secondary-fixed font-semibold text-sm tracking-wide">
+                    TRUSTED FINANCIAL PARTNER
+                </span>
+<h1 class="text-5xl lg:text-7xl font-headline font-extrabold tracking-tight mb-6 leading-tight">
+                    Smart Financial Solutions for Growing Businesses
+                </h1>
+<p class="text-xl text-on-primary-container/80 mb-10 max-w-lg leading-relaxed">
+                    From Tax to Compliance – Arthx Finance Handles It All. Focus on your growth while we manage the intricate ledger of your success.
+                </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-secondary text-white px-8 py-4 rounded-full font-bold text-lg hover:opacity-90 transition-all shadow-lg shadow-secondary/20">
+                        Book Consultation
+                    </button>
+<button class="bg-white/10 backdrop-blur-md text-white border border-white/20 px-8 py-4 rounded-full font-bold text-lg hover:bg-white/20 transition-all">
+                        Explore Services
+                    </button>
+</div>
+</div>
+<div class="relative hidden lg:block">
+<div class="absolute -top-20 -right-20 w-96 h-96 bg-secondary/10 rounded-full blur-3xl"></div>
+<div class="relative z-10 bg-white/5 backdrop-blur-sm p-4 rounded-[2rem] border border-white/10 shadow-2xl">
+<img alt="Abstract financial visualization" class="rounded-[1.5rem] w-full h-[500px] object-cover" data-alt="Abstract financial visualization with blue glowing crystal graphs and golden accents on a dark corporate background in a high-tech style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6wk714Cuj2XG8k7ST42BAiigVJWC6Kv0sQ8jwlhwVZYFrJspaA74PrcCX0nBdmSVo7xLWBjpuTWn29bj3iR1kUu9QYv9d9zsaAlukVdSCX4WORdVf7nAx58H4qabLio8uPL5qY7UKlAnWiMHWZPj-rjh0Ie4OmA6sBnDoTxLuI1FYzssygUXv8w6wTaMRamXM1KBb9GNjt5XSSK3XYejGPdwFrTrWty7MRUObWK2oPqY1ppmR72M9uF7BTOL31uHoifjjZYFVLR3Q"/>
+<div class="absolute -bottom-6 -left-6 bg-surface-container-lowest p-6 rounded-2xl shadow-2xl text-on-surface max-w-[200px]">
+<p class="text-sm font-bold text-secondary mb-1">99.9% Accuracy</p>
+<p class="text-xs text-slate-500">Industry-leading compliance standards for every client.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us -->
+<section class="py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div class="max-w-2xl">
+<h2 class="text-4xl font-headline font-bold text-primary mb-4 tracking-tight">Precision in Every Transaction</h2>
+<p class="text-lg text-slate-600">We provide a bespoke financial architecture designed for institutional-grade reliability.</p>
+</div>
+<div class="flex gap-4">
+<div class="flex items-center gap-2 px-4 py-2 bg-tertiary-fixed rounded-full text-on-tertiary-fixed font-semibold text-sm">
+<span class="material-symbols-outlined text-[18px]">verified</span> Verified Experts
+                    </div>
+</div>
+</div>
+<div class="grid md:grid-cols-4 gap-8">
+<div class="p-8 bg-surface-container-low rounded-3xl transition-transform hover:-translate-y-2">
+<span class="material-symbols-outlined text-4xl text-secondary mb-6">person_check</span>
+<h3 class="text-xl font-bold mb-3 text-primary">Expert CAs</h3>
+<p class="text-slate-600 text-sm leading-relaxed">Dedicated Chartered Accountants with decades of collective industry wisdom.</p>
+</div>
+<div class="p-8 bg-surface-container-low rounded-3xl transition-transform hover:-translate-y-2">
+<span class="material-symbols-outlined text-4xl text-secondary mb-6">gavel</span>
+<h3 class="text-xl font-bold mb-3 text-primary">Compliance</h3>
+<p class="text-slate-600 text-sm leading-relaxed">Stay ahead of changing regulations with our proactive monitoring systems.</p>
+</div>
+<div class="p-8 bg-surface-container-low rounded-3xl transition-transform hover:-translate-y-2">
+<span class="material-symbols-outlined text-4xl text-secondary mb-6">analytics</span>
+<h3 class="text-xl font-bold mb-3 text-primary">Accuracy</h3>
+<p class="text-slate-600 text-sm leading-relaxed">Zero-error tolerance powered by human expertise and digital precision.</p>
+</div>
+<div class="p-8 bg-surface-container-low rounded-3xl transition-transform hover:-translate-y-2">
+<span class="material-symbols-outlined text-4xl text-secondary mb-6">handshake</span>
+<h3 class="text-xl font-bold mb-3 text-primary">Client-Centric</h3>
+<p class="text-slate-600 text-sm leading-relaxed">Bespoke strategies tailored to your unique business growth trajectory.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-20">
+<h2 class="text-4xl font-headline font-extrabold text-primary mb-4 tracking-tighter">Comprehensive Financial Ecosystem</h2>
+<p class="text-slate-600 max-w-2xl mx-auto">Professional services categorized for every stage of your business lifecycle.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+<!-- Service Cards -->
+<div class="group bg-surface-container-lowest p-8 rounded-[2rem] shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between border border-transparent hover:border-secondary/10">
+<div>
+<div class="w-14 h-14 bg-surface-container-low rounded-2xl flex items-center justify-center mb-6 group-hover:bg-secondary-container transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl">account_balance_wallet</span>
+</div>
+<h4 class="text-lg font-bold text-primary mb-3">Income Tax Filing</h4>
+<p class="text-sm text-slate-500 mb-8 leading-relaxed">Optimize your tax liabilities with strategic planning and flawless execution.</p>
+</div>
+<a href="contact.html" class="flex items-center justify-center gap-2 w-full py-3 rounded-xl font-semibold text-secondary hover:bg-secondary/5 transition-all group">
+                        Consult Now <span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+<div class="group bg-surface-container-lowest p-8 rounded-[2rem] shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between border border-transparent hover:border-secondary/10">
+<div>
+<div class="w-14 h-14 bg-surface-container-low rounded-2xl flex items-center justify-center mb-6 group-hover:bg-secondary-container transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl">receipt_long</span>
+</div>
+<h4 class="text-lg font-bold text-primary mb-3">GST Compliance</h4>
+<p class="text-sm text-slate-500 mb-8 leading-relaxed">Seamless filing and management of GST to ensure business continuity.</p>
+</div>
+<a href="contact.html" class="flex items-center justify-center gap-2 w-full py-3 rounded-xl font-semibold text-secondary hover:bg-secondary/5 transition-all group">
+                        Consult Now <span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+<div class="group bg-surface-container-lowest p-8 rounded-[2rem] shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between border border-transparent hover:border-secondary/10">
+<div>
+<div class="w-14 h-14 bg-surface-container-low rounded-2xl flex items-center justify-center mb-6 group-hover:bg-secondary-container transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl">rule</span>
+</div>
+<h4 class="text-lg font-bold text-primary mb-3">Audit</h4>
+<p class="text-sm text-slate-500 mb-8 leading-relaxed">Rigorous internal and statutory audits to validate your structural integrity.</p>
+</div>
+<a href="contact.html" class="flex items-center justify-center gap-2 w-full py-3 rounded-xl font-semibold text-secondary hover:bg-secondary/5 transition-all group">
+                        Consult Now <span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+<div class="group bg-surface-container-lowest p-8 rounded-[2rem] shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between border border-transparent hover:border-secondary/10">
+<div>
+<div class="w-14 h-14 bg-surface-container-low rounded-2xl flex items-center justify-center mb-6 group-hover:bg-secondary-container transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl">domain</span>
+</div>
+<h4 class="text-lg font-bold text-primary mb-3">Incorporation</h4>
+<p class="text-sm text-slate-500 mb-8 leading-relaxed">Start your journey on solid ground with expert company registration.</p>
+</div>
+<a href="contact.html" class="flex items-center justify-center gap-2 w-full py-3 rounded-xl font-semibold text-secondary hover:bg-secondary/5 transition-all group">
+                        Consult Now <span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+<div class="group bg-surface-container-lowest p-8 rounded-[2rem] shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between border border-transparent hover:border-secondary/10">
+<div>
+<div class="w-14 h-14 bg-surface-container-low rounded-2xl flex items-center justify-center mb-6 group-hover:bg-secondary-container transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl">file_present</span>
+</div>
+<h4 class="text-lg font-bold text-primary mb-3">TDS/ROC</h4>
+<p class="text-sm text-slate-500 mb-8 leading-relaxed">Handling complex regulatory filings so you can focus on core operations.</p>
+</div>
+<a href="contact.html" class="flex items-center justify-center gap-2 w-full py-3 rounded-xl font-semibold text-secondary hover:bg-secondary/5 transition-all group">
+                        Consult Now <span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+<div class="group bg-surface-container-lowest p-8 rounded-[2rem] shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between border border-transparent hover:border-secondary/10">
+<div>
+<div class="w-14 h-14 bg-surface-container-low rounded-2xl flex items-center justify-center mb-6 group-hover:bg-secondary-container transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl">verified_user</span>
+</div>
+<h4 class="text-lg font-bold text-primary mb-3">Statutory Filings</h4>
+<p class="text-sm text-slate-500 mb-8 leading-relaxed">Maintain legal standing with timely and accurate statutory disclosures.</p>
+</div>
+<a href="contact.html" class="flex items-center justify-center gap-2 w-full py-3 rounded-xl font-semibold text-secondary hover:bg-secondary/5 transition-all group">
+                        Consult Now <span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+<div class="group bg-surface-container-lowest p-8 rounded-[2rem] shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between border border-transparent hover:border-secondary/10">
+<div>
+<div class="w-14 h-14 bg-surface-container-low rounded-2xl flex items-center justify-center mb-6 group-hover:bg-secondary-container transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl">calculate</span>
+</div>
+<h4 class="text-lg font-bold text-primary mb-3">Accounting</h4>
+<p class="text-sm text-slate-500 mb-8 leading-relaxed">Digital-first bookkeeping that provides real-time financial clarity.</p>
+</div>
+<a href="contact.html" class="flex items-center justify-center gap-2 w-full py-3 rounded-xl font-semibold text-secondary hover:bg-secondary/5 transition-all group">
+                        Consult Now <span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+<div class="group bg-surface-container-lowest p-8 rounded-[2rem] shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between border border-transparent hover:border-secondary/10">
+<div>
+<div class="w-14 h-14 bg-surface-container-low rounded-2xl flex items-center justify-center mb-6 group-hover:bg-secondary-container transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl">license</span>
+</div>
+<h4 class="text-lg font-bold text-primary mb-3">Certification</h4>
+<p class="text-sm text-slate-500 mb-8 leading-relaxed">Official financial certifications for varied business and regulatory needs.</p>
+</div>
+<a href="contact.html" class="flex items-center justify-center gap-2 w-full py-3 rounded-xl font-semibold text-secondary hover:bg-secondary/5 transition-all group">
+                        Consult Now <span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+<div class="group bg-surface-container-lowest p-8 rounded-[2rem] shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between border border-transparent hover:border-secondary/10">
+<div>
+<div class="w-14 h-14 bg-surface-container-low rounded-2xl flex items-center justify-center mb-6 group-hover:bg-secondary-container transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl">forum</span>
+</div>
+<h4 class="text-lg font-bold text-primary mb-3">Advisory</h4>
+<p class="text-sm text-slate-500 mb-8 leading-relaxed">Strategic consulting to navigate complex market cycles and growth.</p>
+</div>
+<a href="contact.html" class="flex items-center justify-center gap-2 w-full py-3 rounded-xl font-semibold text-secondary hover:bg-secondary/5 transition-all group">
+                        Consult Now <span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+<div class="group bg-surface-container-lowest p-8 rounded-[2rem] shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between border border-transparent hover:border-secondary/10 lg:col-span-1">
+<div>
+<div class="w-14 h-14 bg-surface-container-low rounded-2xl flex items-center justify-center mb-6 group-hover:bg-secondary-container transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl">payments</span>
+</div>
+<h4 class="text-lg font-bold text-primary mb-3">Loan Assistance</h4>
+<p class="text-sm text-slate-500 mb-8 leading-relaxed">Facilitating capital access with professional documentation and liaison.</p>
+</div>
+<a href="contact.html" class="flex items-center justify-center gap-2 w-full py-3 rounded-xl font-semibold text-secondary hover:bg-secondary/5 transition-all group">
+                        Consult Now <span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Process Section -->
+<section class="py-24 bg-white">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-20">
+<h2 class="text-4xl font-headline font-extrabold text-primary mb-4 tracking-tighter">Your Journey to Compliance</h2>
+<p class="text-slate-600 max-w-xl mx-auto">A streamlined, four-step methodology designed for maximum efficiency and total transparency.</p>
+</div>
+<div class="relative">
+<div class="absolute top-1/2 left-0 w-full h-0.5 bg-secondary/10 -translate-y-1/2 hidden lg:block"></div>
+<div class="grid lg:grid-cols-4 gap-12">
+<div class="relative flex flex-col items-center text-center z-10">
+<div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center font-bold text-xl mb-6 shadow-xl shadow-primary/20">01</div>
+<h4 class="text-xl font-bold text-primary mb-3">Consultation</h4>
+<p class="text-slate-500 text-sm">Deep discovery of your financial landscape and goals.</p>
+</div>
+<div class="relative flex flex-col items-center text-center z-10">
+<div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center font-bold text-xl mb-6 shadow-xl shadow-primary/20">02</div>
+<h4 class="text-xl font-bold text-primary mb-3">Documentation</h4>
+<p class="text-slate-500 text-sm">Secure collection and expert verification of essential data.</p>
+</div>
+<div class="relative flex flex-col items-center text-center z-10">
+<div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center font-bold text-xl mb-6 shadow-xl shadow-primary/20">03</div>
+<h4 class="text-xl font-bold text-primary mb-3">Execution</h4>
+<p class="text-slate-500 text-sm">Precise filing and processing by our specialized task force.</p>
+</div>
+<div class="relative flex flex-col items-center text-center z-10">
+<div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center font-bold text-xl mb-6 shadow-xl shadow-primary/20">04</div>
+<h4 class="text-xl font-bold text-primary mb-3">Support</h4>
+<p class="text-slate-500 text-sm">Ongoing monitoring and post-execution advisory assistance.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-24 bg-surface-container-low overflow-hidden">
+<div class="max-w-7xl mx-auto px-8">
+<h2 class="text-4xl font-headline font-extrabold text-primary mb-16 tracking-tighter text-center">Voices of Success</h2>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="bg-surface-container-lowest p-10 rounded-[2.5rem] shadow-sm relative">
+<span class="material-symbols-outlined text-6xl text-secondary/10 absolute top-8 right-8">format_quote</span>
+<p class="text-slate-700 italic mb-8 relative z-10 leading-relaxed">
+                        "Arthx Finance transformed our tax strategy from reactive to proactive. Their CAs are not just accountants, they are strategic partners."
+                    </p>
+<div class="flex items-center gap-4">
+<img alt="Portrait of a CEO" class="w-12 h-12 rounded-full object-cover" data-alt="Professional portrait of a middle-aged male executive in a navy suit, clean corporate studio lighting, neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPtOGR50yMJ0gjL1zNAkbhuP8DRh1beH5bo9lJ_IlPh2_tAGviANVVPxOZlzeZ1KzdqRleQlruX86zIGIA-gVJ1AzFc4qK1zdDEJYrXqvsWJa0kBJ_NQdXvRYAPWbBHJ9Ejd7URE8kDKYWeHpfQN8V-COAqESJNMlZT4N9d4mX6TWNctzT8lpM3vK57sAp5FoWx41Z1Ifbaf8LOwMfiWBUvctnqBEkO-lPeagb8f4xV7ozz0x2RvyyaIy31NadYV3QK5TJTKjl0aqk"/>
+<div>
+<h5 class="font-bold text-primary">Vikram Mehta</h5>
+<p class="text-xs text-slate-500 font-medium">CEO, Solaris Tech</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-10 rounded-[2.5rem] shadow-sm relative border-2 border-secondary/20">
+<span class="material-symbols-outlined text-6xl text-secondary/10 absolute top-8 right-8">format_quote</span>
+<p class="text-slate-700 italic mb-8 relative z-10 leading-relaxed">
+                        "Their GST compliance engine is flawless. We haven't missed a deadline or had a single query since partnering with Arthx."
+                    </p>
+<div class="flex items-center gap-4">
+<img alt="Portrait of an Operations Director" class="w-12 h-12 rounded-full object-cover" data-alt="Professional portrait of a confident female operations director, modern office background with soft bokeh, high-end professional lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZNLeesBmlOBqgWWRaEUzlBibwaVK2xdo_YFoWcqETdUNP6oMwlsrMghZENdZkBLVTflw1rEig0BTSIUSOPtPhSPM6syXhezNPTFdhLSfTx9Yvn-sE5wKZRujsx2JT62vdQ0_7lf846diGItJnZzxnn6O_0suYj0Rodldf1-qxo8NmJ8C74Fgwy8siiDn5r830SuEpahJs3nJmd8htxuQlAAqirm3B8ogwfckeQmuo4iZtOvtyyt42MvQgIRBQDAIm8c5xebXe1lN4"/>
+<div>
+<h5 class="font-bold text-primary">Ananya Iyer</h5>
+<p class="text-xs text-slate-500 font-medium">Operations Director, Krafton</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-10 rounded-[2.5rem] shadow-sm relative">
+<span class="material-symbols-outlined text-6xl text-secondary/10 absolute top-8 right-8">format_quote</span>
+<p class="text-slate-700 italic mb-8 relative z-10 leading-relaxed">
+                        "The level of transparency during our incorporation process was refreshing. They handled the ROC filings like clockwork."
+                    </p>
+<div class="flex items-center gap-4">
+<img alt="Portrait of a Startup Founder" class="w-12 h-12 rounded-full object-cover" data-alt="Professional close-up of a young male startup founder, natural outdoor lighting, urban business district background in soft focus" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjvQoNleRg4X3BLNCKjx4v1Yw1bw-29xKZ0k2FaqQwm3I7o6T_PaTTEuR0bmTO2pNgWwFhaA-Md-0Cg9C-irHH8JqIhqjYpvoHUZOCY_y0lGnDZSsU0fPEwqoGX0B17bNZ-CSR7SphfHMlTQUBVSSsDvAykxxNj_WRBrWPduALozwMymUskZv3z3XpFCqZqhJS2tHh1Uw157dhJA_yA9aHHMkysz_cX9-sUXV8WDgM-y3LkPc5YRDL-bGeIrOjxfwC-ZowbG0rToLC"/>
+<div>
+<h5 class="font-bold text-primary">Siddharth Rao</h5>
+<p class="text-xs text-slate-500 font-medium">Founder, UrbanEdge</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-16 px-8 mt-auto bg-[#f6f3f2] dark:bg-slate-900 font-['Inter'] text-sm">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+<div>
+<span class="text-xl font-black text-[#002D62] dark:text-white mb-4 block"><img alt="Arthx Finance Logo" class="h-10 w-auto object-contain mb-4" src="https://lh3.googleusercontent.com/aida/ADBb0uh6LmItOfzbsCxD7ZcEmLNmYj9u20gxEBsMA33rRqiXkMhBIaB3JHS8N3wlotu3WJv8w3_iyxK8SnNCHnLKu5DiuYXc678pT_FKuqCuPKDTC5xKD1YtjMydFXEEBlNKkGbAj9kzvEWyJ2ss6JpmEWCXI0U5O3iZSr8D7ekVgFiEUnNNCmS8KLmVYxkXtSuePBkNzETBNQAnBfC0iCOzw8rWCmJGS-YUUxk9muYdgL6J_AG18k0k2gzuzpOtfe4N_gMAiJLjU6dWiQ"/></span>
+<p class="text-slate-500 dark:text-slate-400 mb-6 leading-relaxed">
+                    Precision-engineered financial services for the modern institutional landscape.
+                </p>
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full bg-white dark:bg-slate-800 flex items-center justify-center shadow-sm text-primary dark:text-blue-400">
+<span class="material-symbols-outlined text-[20px]">public</span>
+</div>
+<div class="w-10 h-10 rounded-full bg-white dark:bg-slate-800 flex items-center justify-center shadow-sm text-primary dark:text-blue-400">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+</div>
+</div>
+</div>
+<div>
+<h6 class="font-bold text-primary dark:text-blue-400 mb-6 uppercase tracking-wider text-xs">Quick Links</h6>
+<ul class="space-y-4">
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-[#735c00] transition-colors" href="index.html">Home</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-[#735c00] transition-colors" href="services.html">Services</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-[#735c00] transition-colors" href="about.html">About Us</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-[#735c00] transition-colors" href="contact.html">Contact</a></li>
+</ul>
+</div>
+<div>
+<h6 class="font-bold text-primary dark:text-blue-400 mb-6 uppercase tracking-wider text-xs">Legal</h6>
+<ul class="space-y-4">
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-[#735c00] transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-[#735c00] transition-colors" href="#">Terms of Service</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-[#735c00] transition-colors" href="#">Compliance</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-[#735c00] transition-colors" href="#">Sitemap</a></li>
+</ul>
+</div>
+<div>
+<h6 class="font-bold text-primary dark:text-blue-400 mb-6 uppercase tracking-wider text-xs">Newsletter</h6>
+<p class="text-slate-500 dark:text-slate-400 mb-6 text-xs">Get insights on tax and compliance directly in your inbox.</p>
+<div class="flex gap-2">
+<input class="flex-1 bg-white dark:bg-slate-800 border-none rounded-xl px-4 text-xs focus:ring-2 focus:ring-secondary" placeholder="Email Address" type="email"/>
+<button class="bg-secondary text-white p-2 rounded-xl">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-16 pt-8 border-t border-slate-200 dark:border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-slate-500 dark:text-slate-400">© 2024 Arthx Finance. All Rights Reserved. | Designed and Developed by <a href="https://nakranitechno.onrender.com/" class="text-secondary hover:underline transition-all">Nakrani Techno & Solution</a></p>
+<div class="flex gap-8">
+<span class="text-slate-500 flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-secondary"></span> Server Status: Optimal</span>
+</div>
+</div>
+</footer>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const fadeElements = document.querySelectorAll('section h1, section h2, section h3, section h4, section p, .bg-surface-container-low, .bg-surface-container-lowest, img, .relative.z-10');
+      fadeElements.forEach((el, index) => {
+        if(!el.hasAttribute('data-aos')) {
+          el.setAttribute('data-aos', 'fade-up');
+        }
+      });
+      AOS.init({ 
+        duration: 600,
+        easing: 'ease-out-cubic',
+        once: true, 
+        offset: 50,
+        delay: 50
+      });
+    });
+  </script>
+</body></html>
